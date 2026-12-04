@@ -1,0 +1,239 @@
+hub CutAndTagHub
+shortLabel Histone CUT&Tag
+longLabel Histone CUT&Tag, DOX vs VEH at tx+0, tx+24, tx+144
+useOneFile on
+email Ermatthe@utmb.edu
+
+genome hg38
+
+track cutandtag
+compositeTrack on
+type bigWig
+shortLabel Histone CUT&Tag
+longLabel Histone CUT&Tag, DOX vs VEH at tx+0, tx+24, tx+144 (merged replicates)
+subGroup1 histone Histone H3K27ac=H3K27ac H3K36me3=H3K36me3 H3K27me3=H3K27me3 H3K9me3=H3K9me3
+subGroup2 trt Treatment DOX=DOX VEH=VEH
+subGroup3 time Time tx0=tx+0 tx24=tx+24 tx144=tx+144
+dimensions dimX=time dimY=trt dimA=histone
+sortOrder histone=+ trt=+ time=+
+dragAndDrop subTracks
+visibility full
+autoScale on
+maxHeightPixels 100:40:20
+
+    track H3K27ac_DOX_tx0
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=DOX time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_DOX_24T_group.bw
+    shortLabel H3K27ac DOX tx+0
+    longLabel H3K27ac DOX tx+0 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K27ac_DOX_tx24
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=DOX time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_DOX_24R_group.bw
+    shortLabel H3K27ac DOX tx+24
+    longLabel H3K27ac DOX tx+24 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K27ac_DOX_tx144
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=DOX time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_DOX_144R_group.bw
+    shortLabel H3K27ac DOX tx+144
+    longLabel H3K27ac DOX tx+144 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K27ac_VEH_tx0
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=VEH time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_VEH_24T_group.bw
+    shortLabel H3K27ac VEH tx+0
+    longLabel H3K27ac VEH tx+0 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K27ac_VEH_tx24
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=VEH time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_VEH_24R_group.bw
+    shortLabel H3K27ac VEH tx+24
+    longLabel H3K27ac VEH tx+24 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K27ac_VEH_tx144
+    parent cutandtag on
+    subGroups histone=H3K27ac trt=VEH time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27ac_VEH_144R_group.bw
+    shortLabel H3K27ac VEH tx+144
+    longLabel H3K27ac VEH tx+144 (merged)
+    color 0,128,0
+    type bigWig
+
+    track H3K36me3_DOX_tx0
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=DOX time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_DOX_24T_group.bw
+    shortLabel H3K36me3 DOX tx+0
+    longLabel H3K36me3 DOX tx+0 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K36me3_DOX_tx24
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=DOX time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_DOX_24R_group.bw
+    shortLabel H3K36me3 DOX tx+24
+    longLabel H3K36me3 DOX tx+24 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K36me3_DOX_tx144
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=DOX time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_DOX_144R_group.bw
+    shortLabel H3K36me3 DOX tx+144
+    longLabel H3K36me3 DOX tx+144 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K36me3_VEH_tx0
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=VEH time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_VEH_24T_group.bw
+    shortLabel H3K36me3 VEH tx+0
+    longLabel H3K36me3 VEH tx+0 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K36me3_VEH_tx24
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=VEH time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_VEH_24R_group.bw
+    shortLabel H3K36me3 VEH tx+24
+    longLabel H3K36me3 VEH tx+24 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K36me3_VEH_tx144
+    parent cutandtag on
+    subGroups histone=H3K36me3 trt=VEH time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K36me3_VEH_144R_group.bw
+    shortLabel H3K36me3 VEH tx+144
+    longLabel H3K36me3 VEH tx+144 (merged)
+    color 0,0,200
+    type bigWig
+
+    track H3K27me3_DOX_tx0
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=DOX time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_DOX_24T_group.bw
+    shortLabel H3K27me3 DOX tx+0
+    longLabel H3K27me3 DOX tx+0 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K27me3_DOX_tx24
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=DOX time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_DOX_24R_group.bw
+    shortLabel H3K27me3 DOX tx+24
+    longLabel H3K27me3 DOX tx+24 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K27me3_DOX_tx144
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=DOX time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_DOX_144R_group.bw
+    shortLabel H3K27me3 DOX tx+144
+    longLabel H3K27me3 DOX tx+144 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K27me3_VEH_tx0
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=VEH time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_VEH_24T_group.bw
+    shortLabel H3K27me3 VEH tx+0
+    longLabel H3K27me3 VEH tx+0 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K27me3_VEH_tx24
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=VEH time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_VEH_24R_group.bw
+    shortLabel H3K27me3 VEH tx+24
+    longLabel H3K27me3 VEH tx+24 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K27me3_VEH_tx144
+    parent cutandtag on
+    subGroups histone=H3K27me3 trt=VEH time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K27me3_VEH_144R_group.bw
+    shortLabel H3K27me3 VEH tx+144
+    longLabel H3K27me3 VEH tx+144 (merged)
+    color 200,0,0
+    type bigWig
+
+    track H3K9me3_DOX_tx0
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=DOX time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_DOX_24T_group.bw
+    shortLabel H3K9me3 DOX tx+0
+    longLabel H3K9me3 DOX tx+0 (merged)
+    color 100,100,100
+    type bigWig
+
+    track H3K9me3_DOX_tx24
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=DOX time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_DOX_24R_group.bw
+    shortLabel H3K9me3 DOX tx+24
+    longLabel H3K9me3 DOX tx+24 (merged)
+    color 100,100,100
+    type bigWig
+
+    track H3K9me3_DOX_tx144
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=DOX time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_DOX_144R_group.bw
+    shortLabel H3K9me3 DOX tx+144
+    longLabel H3K9me3 DOX tx+144 (merged)
+    color 100,100,100
+    type bigWig
+
+    track H3K9me3_VEH_tx0
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=VEH time=tx0
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_VEH_24T_group.bw
+    shortLabel H3K9me3 VEH tx+0
+    longLabel H3K9me3 VEH tx+0 (merged)
+    color 100,100,100
+    type bigWig
+
+    track H3K9me3_VEH_tx24
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=VEH time=tx24
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_VEH_24R_group.bw
+    shortLabel H3K9me3 VEH tx+24
+    longLabel H3K9me3 VEH tx+24 (merged)
+    color 100,100,100
+    type bigWig
+
+    track H3K9me3_VEH_tx144
+    parent cutandtag on
+    subGroups histone=H3K9me3 trt=VEH time=tx144
+    bigDataUrl https://genome.ucsc.edu/hubspace/8e/ermatthe/defaultHub/H3K9me3_VEH_144R_group.bw
+    shortLabel H3K9me3 VEH tx+144
+    longLabel H3K9me3 VEH tx+144 (merged)
+    color 100,100,100
+    type bigWig
+
